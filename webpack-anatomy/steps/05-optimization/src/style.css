@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: system-ui, sans-serif;
+  background: #101418;
+  color: #e6edf3;
+}
+
+.report {
+  columns: 4;
+  font-size: 13px;
+  color: #8ed6fb;
+}
