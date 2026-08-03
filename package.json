@@ -1,0 +1,14 @@
+{
+  "name": "react-from-scratch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vite 없이 webpack · Babel · TypeScript 로 React 앱의 빌드 환경을 한 단계씩 직접 만드는 학습 playground",
+  "scripts": {},
+  "engines": {
+    "node": ">=20.9"
+  },
+  "devDependencies": {
+    "webpack": "^5.101.0",
+    "webpack-cli": "^7.0.0"
+  }
+}
